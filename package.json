@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "lightweight-charts": "^5.0.9",
+    "lucide-react": "^0.554.0",
+    "ws": "^8.18.3",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "ts-node": "^10.9.2"
+  }
+}
